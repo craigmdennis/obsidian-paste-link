@@ -1,0 +1,11 @@
+{
+	"id": "paste-link",
+	"name": "Paste Link",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Convert selected text into a Markdown link when you paste a URL over it.",
+	"author": "Craig Dennis",
+	"authorUrl": "https://github.com/craigmdennis",
+	"fundingUrl": "https://buymeacoffee.com/craigmdennis",
+	"isDesktopOnly": false
+}

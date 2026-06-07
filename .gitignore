@@ -1,0 +1,24 @@
+# Build output
+main.js
+main.js.map
+*.js.map
+
+# Node modules
+node_modules/
+
+# NPM
+package-lock.json
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
